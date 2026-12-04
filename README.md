@@ -40,7 +40,7 @@ It is used as the builder for the `arch-pacstrap`, `cachyos-pacstrap` and
 
 - `charly.yml` — the `pacstrap-builder:` candy entity (the `distro:` package arm
   and the `plan:` `check:` assertions).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
